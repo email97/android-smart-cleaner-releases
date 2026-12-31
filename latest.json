@@ -2,9 +2,9 @@
   "versionCode": 11,
   "versionName": "1.1.0",
   "releaseDate": "2026-12-31",
-  "publishedAt": "2026-12-31T09:50:56Z",
+  "publishedAt": "2026-12-31T09:53:13Z",
   "releaseNotes": "1탭 인앱 업데이트 · 권한 배너 · 사진·영상 스마트 분류(연대·월별/위치별/주제별) · 홈 대분류 용량 막대 · 쉬운 등급 이름 · 삭제 전 열람 시트. 얼굴 인식 클러스터링은 v1.2.0 예정.",
   "apkUrl": "https://github.com/email97/android-smart-cleaner-releases/releases/download/v1.1.0/android-smart-cleaner-1.1.0.apk",
-  "sha256": "89dc68630ceb04ce658898d94683d9327ffd5d7dadc60c32a8df7a496243c338",
-  "sizeBytes": 102892255
+  "sha256": "97440159046c6022135deb93bd0b4daa05eb765fa6aedb9b44da18bdf82eca4d",
+  "sizeBytes": 41277397
 }
